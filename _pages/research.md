@@ -14,7 +14,8 @@ Like water, soils can exhibit solid-like, fluid-like, and gas-like behaviors. Fo
 </p>
 
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
-  <li> Feng, H., Yin, Z.Y., Liang, W., 2025. A novel unified elastoplasticity-μ(I) phase transition model for granular flows from solid-like to fluid-like states and its application.| [DOI](https://doi.org/10.1016/j.enggeo.2025.108054) </li>
+  <li> Feng, H., Yin, Z.Y., Liang, W., 2025. A novel unified elastoplasticity-μ(I) phase transition model for granular flows from solid-like to fluid-like states and its application. </li>
+  <li> Feng, H., Liang, W., Yin, Z. Y., Hu, L., 2025. Material Point Method Modeling of Granular Flow Considering Phase Transition From Solid‐Like to Fluid‐Like States. </li>
 </ul>
 
 <!--
