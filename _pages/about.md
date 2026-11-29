@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <span style="font-family: Arial; font-style: italic;"> 
-  Nice to meet you!  
+  Nice to meet you!
   I am Hang FENG (冯航 in Chinese), from Xishui (习水 in Chinese), a summer mountain resort.  
 </span>
 
@@ -16,7 +16,7 @@ redirect_from:
 
 ## <span style="font-family: Arial; font-style: italic; color: #007ACC;">Research Interests </span>
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
-  <li>Physics-based computational modelling: FEM, MPM, and LBM</li>
-  <li>Earth surface physics: experiments, mathematical models, and field observations</li>
+  <li>Physics-based computational modelling: FEM and MPM</li>
+  <li>Earth surface physics: landslide and surface erosion</li>
   <li>Offshore geotechnical engineering</li>
 </ul>
