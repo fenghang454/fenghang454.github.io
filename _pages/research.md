@@ -14,8 +14,8 @@ Like water, soils can exhibit solid-like, fluid-like, and gas-like behaviors. Fo
 </p>
 
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
-  <li> Feng, H., Yin, Z.Y., Liang, W., 2025. A novel unified elastoplasticity-μ(I) phase transition model for granular flows from solid-like to fluid-like states and its application. </li>
-  <li> Feng, H., Liang, W., Yin, Z. Y., Hu, L., 2025. Material Point Method Modeling of Granular Flow Considering Phase Transition From Solid‐Like to Fluid‐Like States. </li>
+  <li> Feng, H., Yin, Z.Y., Liang, W., 2025. A novel unified elastoplasticity-μ(I) phase transition model for granular flows from solid-like to fluid-like states and its application. Engineering Geology. </li>
+  <li> Feng, H., Liang, W., Yin, Z. Y., Hu, L., 2025. Material Point Method Modeling of Granular Flow Considering Phase Transition From Solid‐Like to Fluid‐Like States.International Journal for Numerical and Analytical Methods in Geomechanics. </li>
 </ul>
 
 <!--
@@ -32,18 +32,11 @@ Like water, soils can exhibit solid-like, fluid-like, and gas-like behaviors. Fo
 ## <span style="font-family: Arial; font-style: italic; color: #007ACC;">2. Physics-based computational mechanics </span>
 <p style="font-family: Arial, sans-serif; line-height: 1.5; text-align: justify;">
 We mainly use the continuum-based method, MPM, to develop an efficient physics-based numerical platform. 
-We develop MPM for fluid simulation: flow past a cylinder
-We develop MPM for soil simulation: granular collumn collapse
-We developed MPM for fluid-soil coupling simulation: submarine landslide and surface erosion
 </p>
 
-<!--
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
-  <li>Numerical method: Material Point Method (MPM)</li>
-  <li>Fluid dynamic mechanics (CFD) via particle method</li>
-  <li>Hybrid numerical model: FVM-MPM, LBM-MPM</li>
+  <li> Feng, H., Yin, Z.Y., Li Y., Liu, Y., 2026. Enhanced cut-cell material point method for viscous incompressible flow past a cylinder: development and validation.Journal of Computational Physics. </li>
 </ul>
--->
 
 <img src="/images/Flow_cylinder.gif" alt="Simulation 2" style="display: block; margin: 15px auto; width: 100%; max-width: 600px; height: 350px; object-fit: contain; background: #fafafa; border: 1px solid #e1e4e8; border-radius: 6px;">
 
@@ -52,11 +45,8 @@ We developed MPM for fluid-soil coupling simulation: submarine landslide and sur
 We also use numerical methods (e.g., FEM and MPM) for engineering problems, such as the foundation's bearing capacity in the offshore engineering and real-world landslides.
 </p>
 
-<!--
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
-  <li>Real-world landslide simulation</li>
-  <li>Offshore geotechnical engineering</li>
+  <li> Feng, H., Yin, Z.Y., Ouyang, C., 2026. Three‑dimensional material point method modeling of the full‑scale Huangtian landslide‑tsunami with a phase‑transition model. Landslides. </li>
 </ul>
--->
 
 <img src="/images/Huangtian.gif" alt="Simulation 3" style="display: block; margin: 15px auto; width: 100%; max-width: 600px; height: 350px; object-fit: contain; background: #fafafa; border: 1px solid #e1e4e8; border-radius: 6px;">
