@@ -26,14 +26,19 @@ Like water, soils can exhibit solid-like, fluid-like, and gas-like behaviors. Fo
 
 ## <span style="font-family: Arial; font-style: italic; color: #007ACC;">2. Physics-based computational mechanics </span>
 <p style="font-family: Arial, sans-serif; line-height: 1.5; text-align: justify;">
-Real-world geohazards (e.g., landslides and soil surface erosion) usually has the large-deformation, large-scale, and multi-physics characteristic. Hence, we use the continuum-based numerical model to develop an efficient physics-based numerical platform.
+We mainly use the continuum-based method, MPM, to develop an efficient physics-based numerical platform. 
+We develop MPM for fluid simulation: flow past a cylinder
+We develop MPM for soil simulation: granular collumn collapse
+We developed MPM for fluid-soil coupling simulation: submarine landslide and surface erosion
 </p>
 
+<!--
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
   <li>Numerical method: Material Point Method (MPM)</li>
   <li>Fluid dynamic mechanics (CFD) via particle method</li>
   <li>Hybrid numerical model: FVM-MPM, LBM-MPM</li>
 </ul>
+-->
 
 <img src="/images/Flow_cylinder.gif" alt="Simulation 2" style="display: block; margin: 15px auto; width: 100%; max-width: 600px; height: 350px; object-fit: contain; background: #fafafa; border: 1px solid #e1e4e8; border-radius: 6px;">
 
@@ -42,9 +47,11 @@ Real-world geohazards (e.g., landslides and soil surface erosion) usually has th
 We also use numerical methods (e.g., FEM and MPM) for engineering problems, such as the foundation's bearing capacity in the offshore engineering and real-world landslides.
 </p>
 
+<!--
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
   <li>Real-world landslide simulation</li>
   <li>Offshore geotechnical engineering</li>
 </ul>
+-->
 
 <img src="/images/Huangtian.gif" alt="Simulation 3" style="display: block; margin: 15px auto; width: 100%; max-width: 600px; height: 350px; object-fit: contain; background: #fafafa; border: 1px solid #e1e4e8; border-radius: 6px;">
