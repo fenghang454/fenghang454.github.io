@@ -42,7 +42,7 @@ We mainly use the continuum-based method, MPM, to develop an efficient physics-b
 
 ## <span style="font-family: Arial; font-style: italic; color: #007ACC;">3. Engineering application </span>
 <p style="font-family: Arial, sans-serif; line-height: 1.5; text-align: justify;">
-We also use numerical methods (e.g., FEM and MPM) for engineering problems, such as the foundation's bearing capacity in the offshore engineering and real-world landslides.
+We also use numerical methods (e.g., FEM and MPM) for engineering problems, e.g., real-world landslides and offshore foundations.
 </p>
 
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
