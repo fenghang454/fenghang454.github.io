@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <span style="font-family: Arial; font-style: italic;"> 
-  Welcome to my personal website.
+  Herein, you can find my eduacation background. 
 </span> 
 
 
