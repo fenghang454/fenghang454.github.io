@@ -13,6 +13,10 @@ author_profile: true
 Like water, soils can exhibit solid-like, fluid-like, and gas-like behaviors. For example, they may behave like a fluid on beaches or in deserts, act as a solid when serving as foundations for buildings, or exhibit gas-like behavior in sandstorms. Our research focuses on these multifaceted and complex behaviors, as well as on unified mathematical models that describe soils across these multiple states.
 </p>
 
+<ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
+  <li>Solid-fluid phase transition model: Feng, H., Yin, Z.Y., Liang, W., 2025. A novel unified elastoplasticity-μ(I) phase transition model for granular flows from solid-like to fluid-like states and its application.</li>
+</ul>
+
 <!--
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
   <li>Solid-fluid phase transition</li>
