@@ -8,8 +8,7 @@ redirect_from:
 ---
 
 <span style="font-family: Arial; font-style: italic;"> 
-  Nice to meet you. Welcome to my personal website!
-  
+  Nice to meet you. Welcome to my personal website!  
   I am Hang FENG (冯航 in Chinese), from Xishui (习水 in Chinese), a summer mountain resort.  
 </span>
 
