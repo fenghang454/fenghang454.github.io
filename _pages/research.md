@@ -12,13 +12,14 @@ author_profile: true
 <p style="font-family: Arial, sans-serif; line-height: 1.5; text-align: justify;">
 Like water, soils can exhibit solid-like, fluid-like, and gas-like behaviors. For example, they may behave like a fluid on beaches or in deserts, act as a solid when serving as foundations for buildings, or exhibit gas-like behavior in sandstorms. Our research focuses on these multifaceted and complex behaviors, as well as on unified mathematical models that describe soils across these multiple states.
 </p>
-
+<--
 <ul style="list-style-position: inside; padding-left: 0; margin-left: 0;">
   <li>Solid-fluid phase transition</li>
   <li>Granular rheology</li>
   <li>Kinetic theory</li>
 </ul>
-
+-->
+  
 <img src="/images/Phase_transition.png" alt="Simulation 1" style="display: block; margin: 15px auto; width: 100%; max-width: 600px; height: 350px; object-fit: contain; background: #fafafa; border: 1px solid #e1e4e8; border-radius: 6px;">
 
 
